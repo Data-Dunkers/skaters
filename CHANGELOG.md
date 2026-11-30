@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-11-30
+
+- Educator guide: Added a link at the top to the Google Doc where readers can add comments and feedback.
+
 ## 2026-11-26
 
 - **Photo Booth**, **Traits**, **Shots**, and **Rocket League** accept teacher nicknames with a `-T` suffix, such as `PS43-T`. **Maintenance** includes them in player lookup.

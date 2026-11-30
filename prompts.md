@@ -1,3 +1,13 @@
+## 2026-11-30T14:36:00-0500
+
+Goal: Link website readers to the educator guide comments document.
+
+Prompt summary: Add a feedback blurb at the top of the Markdown educator guide that directs readers to the supplied Google Doc for comments.
+
+Hostname: m4-mini
+Active agent: Codex
+Technical context: Added a direct Google Doc link in the Markdown source.
+
 ## 2026-11-21T11:46:00-0500
 
 Goal: Improve facilitator-guide web-page link visibility.

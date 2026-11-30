@@ -4,6 +4,8 @@ Hockey × Data Science × AI × Esports
 
 Play Hard. Track Smart. Own Your Story.
 
+Please add comments and feedback in the [Google Doc version of this guide](https://docs.google.com/document/d/1Vv2tDCB5g1SLM84EVq-Bgh7STKGd_5v482H4pKH7gKo/edit?tab=t.0#heading=h.lys7c3kqaprd).
+
 ### Partnership Acknowledgement
 
 Data Skaters acknowledges the support of the Manitoba First Nations Education Resource Centre (MFNERC) and Lotus 8 Esports in helping us build and pilot this program.
