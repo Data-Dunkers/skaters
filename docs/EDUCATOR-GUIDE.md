@@ -67,7 +67,7 @@ As well, you will need:
   * [Epic Games](https://store.epicgames.com) accounts logged in
 * signed media consent forms if you are sharing photos of the event
 
-**Important**: Decide on an *event key* (e.g. MFNSS) and input it into each of the laptops to ensure that all of the collected data is going to the same database.
+**Important**: Decide on an *event key* (e.g., MFNSS) and input it into each of the laptops to ensure that all of the collected data is going to the same database. The event key can be changed on the [Data Skaters main page](https://datadunkers.ca/skaters).
 
 ## Introduction
 
@@ -117,9 +117,9 @@ Starting with the end in mind, show students a [player card](https://datadunkers
 
 * measurement of length, time, counting successful shots
 * first-hand versus second-hand data: differentiate between data they collect themselves and NHL statistics or open data
-* number operations (e.g. doubling chest to fingertip distance to find wingspan, multiplying beats in 15 seconds by four to get beats per minute for heart rate)
-* converting fractions to percents (e.g. successful shots out of six converted to shot percentage)
-* measures of central tendency (e.g. averaging three trials of reaction time, average shot percentages)
+* number operations (e.g., doubling chest to fingertip distance to find wingspan, multiplying beats in 15 seconds by four to get beats per minute for heart rate)
+* converting fractions to percents (e.g., successful shots out of six converted to shot percentage)
+* measures of central tendency (e.g., averaging three trials of reaction time, average shot percentages)
 
 #### Graphing and Relationships
 
@@ -215,9 +215,9 @@ All of the data collected is either stored locally or on a Canadian server manag
 
 ## Data Collection
 
-Each student should create a nickname using their actual initials and a two-digit number (e.g. PS43). Students must use the same ID all day. Although the forms call it a nickname, the initials should be the student's real initials so mistakes can be identified and corrected. *Consider writing the ID on a piece of masking tape for students to use like a nametag.*
+Each student should create a nickname using their actual initials and a two-digit number (e.g., PS43). Students must use the same ID all day. Although the forms call it a nickname, the initials should be the student's real initials so mistakes can be identified and corrected. *Consider writing the ID on a piece of masking tape for students to use like a nametag.*
 
-Divide students into groups, and ensure they know their group number (e.g. tape label on the hockey net).
+Divide students into groups, and ensure they know their group number (e.g., tape label on the hockey net).
 
 We recommend getting students actively collecting data as quickly as possible, with minimal preamble.
 
@@ -267,7 +267,7 @@ Once the students have collected all of their data, the [visualizations page](ht
 
 ### Outliers
 
-Ask students to spot obviously incorrect numbers (e.g. a wingspan that is half of a player's height). Emphasize that input accuracy matters, and that the forms were mostly designed to prevent the input of impossible values (e.g. resting heart rate of 5 bpm). Correcting incorrect values is called *data cleaning*, and is where data scientists spend significant amounts of time.
+Ask students to spot obviously incorrect numbers (e.g., a wingspan that is half of a player's height). Emphasize that input accuracy matters, and that the forms were mostly designed to prevent the input of impossible values (e.g., resting heart rate of 5 bpm). Correcting incorrect values is called *data cleaning*, and is where data scientists spend significant amounts of time.
 
 ### Explore Relationships
 
@@ -284,15 +284,15 @@ Ask students to spot obviously incorrect numbers (e.g. a wingspan that is half o
 
 #### Scatter Plot
 
-* As you show different values on the axes, ask students whether they see a positive or negative correlation, and how strong they think the correlation is.
-* The "hover text" shows up when you hover your mouse curson over a point.
+* As you show different values on the axes, ask students if they see a positive or negative correlation, and how strong they think the correlation is.
+* The "hover text" shows up when you hover your mouse cursor over a point.
 * Demonstrate how you can add a trendline to help visualize relationships. If you have a data column selected under "color" then each will get its own trendline.
 
 #### Correlation Matrix
 
 * Numbers close to 1 (bright blue) show a strong positive relationship. Numbers close to -1 (bright orange) show a strong negative relationship (as one goes up, the other goes down).
 * The diagonal line is because each variable has a perfect (1.00) correlation with itself. Values are also mirrored across this line.
-* Body measurements tend to be correlated (e.g. height, wingspan, and skate size). There likely isn't a strong correlation between physical characteristics and shot percentages.
+* Body measurements tend to be correlated (e.g., height, wingspan, and skate size). There likely isn't a strong correlation between physical characteristics and shot percentages.
 * A similar visualization will be printed on their player card.
 
 ### Jupyter Notebook
@@ -328,7 +328,7 @@ Continuing the AI analysis, give the tool a prompt such as:
 
 `We would like to play some 4 vs 4 ball hockey scrimmage matches, generate fair teams based on the data.`
 
-Then set up and play some matches, and discuss with students if they thought those were fair teams and why or why not. You can also talk about other factors that go into team play that were not collected in the data set (e.g. friendships, leadership skills, effort and attitude, communication and teamwork). This highlights the importance of "data-informed decision making", combining data analysis with human insight and judgment.
+Then set up and play some matches, and discuss with students if they thought those were fair teams and why or why not. You can also talk about other factors that go into team play that were not collected in the data set (e.g., friendships, leadership skills, effort and attitude, communication and teamwork). This highlights the importance of "data-informed decision making", combining data analysis with human insight and judgment.
 
 ## Player Archetypes and Student Critique
 
@@ -390,7 +390,7 @@ Differentiation and accessibility ensure that all students can engage with core 
 1. What worked well?
 2. If we could have improved one thing, what would that be?
 3. Where did students need more support?
-4. Was there anything that detracted from student engagement?
+4. Was there anything that detracted from student engagement? Were there any technical issues?
 5. Do we think students learned about the following topics?
   * data science
   * data sovereignty
@@ -450,7 +450,7 @@ Differentiation and accessibility ensure that all students can engage with core 
 * **Archetype:** A data-informed player profile (such as *Sniper* or *Playmaker*) that groups similar patterns in shooting accuracy and physical measurements.
 * **Bias:** When a dataset or algorithm leaves out important information or favors certain patterns, leading to incomplete or unfair conclusions.
 * **Correlation:** A statistical relationship showing whether two variables move together (positive correlation), move in opposite directions (negative correlation), or have no clear connection.
-* **Central Tendence:** A number that represents the average, middle, or typical value of a group of measurements.
+* **Central Tendency:** A number that represents the average, middle, or typical value of a group of measurements.
 * **Data Cleaning:** Finding and fixing mistakes, typos, or impossible numbers in a dataset before analysing it.
 * **Data Sovereignty:** The right of people, communities, or nations to govern how data collected about them is owned, stored, shared, and used.
 * **First-Hand Data:** Information you collect yourself through direct measurement or observation (like your own shot counts), compared to **second-hand data** collected by others (like NHL statistics).
