@@ -93,6 +93,24 @@ Starting with the end in mind, show students a [player card](https://datadunkers
 8. Play at least one game on "fair teams" as determined by AI from their collected data.
 9. Discuss the archetypes and get a unique player card with their data.
 
+### Pre-Event Checklist
+
+[ ] Confirm bookings for space (gymnasium, large multipurpose room, or outdoor area) and computers.
+[ ] Ensure adequate power outlets for data entry computers and esports computers.
+[ ] Send out and collect signed media and data consent forms from families (if required).
+[ ] Choose a unique **Event Key** (e.g., `MFNSS`) and share it with all facilitators.
+[ ] Test school Wi-Fi and verify that `datadunkers.ca/skaters` and `datadunkers.ca/skaters/card-creator/index.html?testing=true` load without network blocks.
+[ ] Print any required signage, data forms, or templates.
+[ ] Test the colour printer, paper cutter/scissors, and card protectors at the player card assembly table.
+[ ] Connect a laptop to the projector/screen and open the [visualizations page](https://datadunkers.ca/skaters/visualizations).
+[ ] Set up data collection stations:
+  [ ] Open the Data Skaters forms on each group device and enter the **Event Key**.
+  [ ] Tape distance lines in front of each net at **2 feet, 5 feet, 7 feet, and 10 feet**
+  [ ] *(Optional)* Use tape to label 10 cm increments for vertical and horizontal measurements on the wall for height and wingspan.
+  [ ] *(Optional)* Have pencils available for students to record their data offline.
+  [ ] Do not distribute pucks/balls or sticks, but ensure that there is at least one stick and one puck or ball ready to go to each station.
+[ ] *(Optional)* Launch Rocket League on esports stations (Exhibition Mode, 1v1, Snow Day, 3-minute match, no bots) with two controllers connected and Epic Games accounts signed in.
+
 ### Math Connections
 
 #### Data and Number Sense
@@ -119,7 +137,6 @@ Starting with the end in mind, show students a [player card](https://datadunkers
 * standard deviation and z-scores
 * regression analysis
 * algorithmic and computational thinking
-
 
 ### Team Norms
 
@@ -151,9 +168,9 @@ Before beginning the count, ask students to slowly breathe in through their nose
 
 2. 3-Count Breath:
 
-* Slowly inhale through the nose — 1… 2… 3.
+* Slowly inhale through the nose: 1, 2, 3.
 * Gently hold for 2 seconds.
-* Slowly exhale — 3… 2… 1.
+* Slowly exhale: 3, 2, 1.
 
 3. Controlled head rolls:
 
@@ -163,9 +180,9 @@ Before beginning the count, ask students to slowly breathe in through their nose
 
 4. 4-Count Breath:
 
-* Slowly inhale — 1… 2… 3… 4.
+* Slowly inhale: 1, 2, 3, 4.
 * Gently hold for 2 seconds.
-* Slowly exhale — 4… 3… 2… 1.
+* Slowly exhale: 4, 3, 2, 1.
 
 5. Wrist, Forearm, and Finger Mobility:
 
@@ -175,9 +192,9 @@ Before beginning the count, ask students to slowly breathe in through their nose
 
 6. 5-Count Breath:
 
-* Slowly inhale — 1… 2… 3… 4… 5.
+* Slowly inhale: 1, 2, 3, 4, 5.
 * Gently hold for 2 seconds.
-* Slowly exhale — 5… 4… 3… 2… 1.
+* Slowly exhale: 5, 4, 3, 2, 1.
 
 Explain that today will include successful attempts, missed shots, and moments of pressure. The goal is to remain present and focus on the next opportunity.
 
@@ -198,7 +215,7 @@ All of the data collected is either stored locally or on a Canadian server manag
 
 ## Data Collection
 
-Each student should create a nickname using their actual initials and a two-digit number (e.g. PS43). Students must use the same ID all day. Although the forms call it a nickname, the initials must be the student's real initials so mistakes can be identified and corrected. Consider writing the ID on a piece of masking tape for students to use like a nametag.
+Each student should create a nickname using their actual initials and a two-digit number (e.g. PS43). Students must use the same ID all day. Although the forms call it a nickname, the initials should be the student's real initials so mistakes can be identified and corrected. *Consider writing the ID on a piece of masking tape for students to use like a nametag.*
 
 Divide students into groups, and ensure they know their group number (e.g. tape label on the hockey net).
 
@@ -348,16 +365,130 @@ Possible discussion questions:
 6. What important things about a person cannot be captured by data, and why should these missing pieces matter when making decisions?
 7. How can these ideas affect how we use other digital systems?
 
-## Differentiation and Accessibility
+## Appendices and Printable Templates
+
+### Differentiation and Accessibility
 
 Differentiation and accessibility ensure that all students can engage with core data science concepts, regardless of their math background, reading level, or coding experience. By adjusting task complexity, leveraging visual sports analogies, and scaffolding the coding elements, teachers can ensure every learner can analyse data, understand player archetypes, and participate in evidence-based team building. For example:
 
-|Need|Support|
-|-|-|
-|Physical|Offer seated or short-distance stations, recorder roles, larger targets, and low-movement alternatives|
-|Data-entry|Use paired entry, printed tracking sheets, or adult helpers|
-|Language|Post vocabulary with icons, model sentence stems, and allow oral responses before writing|
+| Need | Support |
+| - | - |
+| Physical | Offer seated or short-distance stations, recorder roles, larger targets, and low-movement alternatives |
+| Data-entry | Use paired entry, printed tracking sheets, or adult helpers |
+| Language | Post vocabulary with icons, model sentence stems, and allow oral responses before writing |
 
-## Appendices and Printable Templates
+### Student Exit Ticket
 
+1. A pattern I noticed in my data was: 
+2. One thing my data does not fully show is: 
+3. My archetype felt accurate, partly accurate, or not accurate because: 
+4. One thing I learned about data sovereignty is: 
+5. A question I still have is: 
+
+### Educator Debrief Notes
+
+1. What worked well?
+2. If we could have improved one thing, what would that be?
+3. Where did students need more support?
+4. Was there anything that detracted from student engagement?
+5. Do we think students learned about the following topics?
+  * data science
+  * data sovereignty
+  * statistics and correlations
+  * measurements and estimation
+  * mental focus
+  * AI algorithms
+
+### Station Signage and Quick-Reference Cards
+
+#### Station Setup & Event Key
+
+* Group Number: 
+* Today's Event Key: 
+
+#### Trait Measurement Guide
+
+* **Height (cm):** Stand flat against the wall with heels together and look straight ahead. Measure from the floor to the top of your head in centimetres.
+* **Wingspan (cm):** Stand with your back against the wall and stretch both arms out flat at shoulder height. Measure from the tip of your middle finger on one hand to the tip of your middle finger on the other hand in centimetres. *(Tip: You can also measure from the centre of your chest to one fingertip and double it.)*
+* **Resting Heart Rate (BPM):** Sit quietly for 1 minute. Find your pulse on your wrist or neck, count the beats for **15 seconds**, and **multiply by 4** (or use a pulse oximeter).
+* **Reaction Time (ms):** Complete **3 trials** using the online reaction test on the traits form.
+
+#### Shooting Station Guide
+
+* Take **6 shots** from each marked line (**2 ft, 5 ft, 7 ft, and 10 ft**).
+* Record how many shots go into the net at each distance before moving back to the next line.
+
+### Offline Data Collection Sheet
+
+*(Use this sheet to track measurements at stations before entering them into the digital forms, or if internet access is interrupted.)*
+
+* **Player ID (2 letters + 2 numbers):**
+* **Group Number:** 
+
+| Category | Metric | Trial / Distance | Result |
+| :--- | :--- | :--- | :--- |
+| **Photo Booth** | Player Photo Taken? | — | [ ] Yes |
+| **Traits** | Height | — | ______ cm |
+| **Traits** | Wingspan | — | ______ cm |
+| **Traits** | Skate Size | — | ______ |
+| **Traits** | Birth Month | — | ______ |
+| **Traits** | Resting Heart Rate | 15-sec count: ____ × 4 | ______ BPM |
+| **Traits** | Reaction Time | Trial 1 / Trial 2 / Trial 3 | ____ / ____ / ____ ms |
+| **Hockey Shots** | Short Range | **2 feet** | ____ / 6 |
+| **Hockey Shots** | Mid-Short Range | **5 feet** | ____ / 6 |
+| **Hockey Shots** | Mid-Long Range | **7 feet** | ____ / 6 |
+| **Hockey Shots** | Long Range | **10 feet** | ____ / 6 |
+| **Rocket League** | Score | 1v1 Snow Day | ____ |
+| **Rocket League** | Goals | 1v1 Snow Day | ____ |
+| **Rocket League** | Assists | 1v1 Snow Day | ____ |
+| **Rocket League** | Saves | 1v1 Snow Day | ____ |
+| **Rocket League** | Shots | 1v1 Snow Day | ____ |
+
+### Vocabulary
+
+* **Algorithm:** A step-by-step set of procedures or rules to follow.
+* **Archetype:** A data-informed player profile (such as *Sniper* or *Playmaker*) that groups similar patterns in shooting accuracy and physical measurements.
+* **Bias:** When a dataset or algorithm leaves out important information or favors certain patterns, leading to incomplete or unfair conclusions.
+* **Correlation:** A statistical relationship showing whether two variables move together (positive correlation), move in opposite directions (negative correlation), or have no clear connection.
+* **Central Tendence:** A number that represents the average, middle, or typical value of a group of measurements.
+* **Data Cleaning:** Finding and fixing mistakes, typos, or impossible numbers in a dataset before analysing it.
+* **Data Sovereignty:** The right of people, communities, or nations to govern how data collected about them is owned, stored, shared, and used.
+* **First-Hand Data:** Information you collect yourself through direct measurement or observation (like your own shot counts), compared to **second-hand data** collected by others (like NHL statistics).
+* **OCAP®:** A set of principles—**O**wnership, **C**ontrol, **A**ccess, and **P**ossession—that establish how First Nations data should be governed and protected.
+* **Outlier:** A data point that stands far apart from the rest of the group, often caused by a rare performance or a measurement/typing error.
+* **Trendline:** A straight or curved line added to a scatter plot to show the general direction of a relationship between two variables.
+* **Variable:** Any characteristic, number, or quantity that can be different values across measurements or observations.
+* **Z-Score:** A number that shows how far above or below the group average a specific measurement is.
+
+### Sample Consent and Data Privacy Letter
+
+**Subject:** Student Participation and Data Privacy Information: Data Skaters
+
+Dear Parents and Guardians,
+
+On **[Date]**, our class will participate in **Data Skaters**, a hands-on learning program designed by Dell Canada, The PS43 Foundation, and Lotus 8 Esports. Through floor hockey, movement exercises, and optional esports activities, students will collect and analyse their own sports statistics while learning about data science, artificial intelligence, and Indigenous data sovereignty principles (OCAP®).
+
+**How Student Data Is Handled**
+* **What is collected:** Students use a four-character Player ID (their initials plus two digits) to record physical measurements (height, wingspan, reaction time, resting heart rate), floor hockey shot accuracy, and a player photo for a printed trading card.
+* **Storage and deletion:** All data is stored securely on a Canadian server managed by the Data Skaters team solely to generate class visualizations and print each student's personal player card. **All participant data is permanently deleted from the server after the workshop**, leaving students in full possession of their own printed card.
+* **Media consent:** Photos taken in the photobooth are used only for the student's player card unless you grant separate permission below for event photos to be shared by the school or program partners.
+
+Please complete and return the form below by **[Return Date]**. If you have any questions, please contact **[Teacher Name]** at **[Email/Phone]**.
+
+Sincerely,
+
+**[Teacher / Principal Name]**  
+**[School Name]**
+
+---
+
+**Student Name:** ____________________________________ **Grade / Class:** ______________
+
+* **Program Participation:**
+  * [ ] I give permission for my child to participate in the Data Skaters physical and data collection activities.
+* **Event Photography & Media Consent (Optional):**
+  * [ ] I give permission for general event photos/videos including my child to be shared by the school and Data Skaters partners for educational and promotional purposes.
+  * [ ] Please do **not** include my child in general event photos/videos (photobooth image will still be printed solely on their personal player card).
+
+**Parent/Guardian Signature:** _______________________________ **Date:** ______________
 
